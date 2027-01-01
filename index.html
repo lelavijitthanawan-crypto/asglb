@@ -1182,6 +1182,7 @@
       };
 
       input.value = '';
+      spawnDanmakuBubble(payload, true);
       db.collection('danmaku').add(payload).catch(() => {
         showToast('Failed to post live thought. Check Firestore Rules.');
       });
